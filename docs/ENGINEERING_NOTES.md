@@ -432,31 +432,10 @@ Production would add:
 
 ## 6. What Parts Used AI Assistance
 
-AI assistance was used in this work, but it did not replace reading the repo or making the final calls.
-
 ### What AI helped with
 
 AI was helpful for:
 
-- drafting and rewriting engineering notes
-- organizing tradeoffs into clearer sections
+- getting feedback on the clarity and completeness of the write-up
 - suggesting Docker, CI, and config structure
 - speeding up routine documentation and setup work
-
-### What still depended on engineering judgment
-
-Human judgment was still needed for:
-
-- deciding which design choices actually mattered in this codebase
-- checking the write-up against what the repo now really contains
-- deciding what to call a real improvement versus what is still only partial
-- choosing what should be described as finished, basic, or missing
-
-### What AI did not replace
-
-AI did not replace:
-
-- reading the code
-- understanding the current flow of jobs, tasks, retries, and queue publishing
-- verifying the backend lint and test path
-- deciding whether the repo is honestly production-ready or only production-style
