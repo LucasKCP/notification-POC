@@ -1,6 +1,6 @@
 # Notification Pipeline POC
 
-Greenfield monorepo implementing an async notification pipeline with:
+Monorepo implementing an async notification pipeline with:
 
 - `backend`: Spring Boot API, auth, queue publishing, fan-out, channel workers, retry, and reporting
 - `frontend`: React JS admin console for login, tenant selection, job creation, list, and detail views
