@@ -1,0 +1,24 @@
+app:
+  messaging:
+    enabled: ${APP_MESSAGING_ENABLED:true}
+
+spring:
+  datasource:
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:20}
+      minimum-idle: ${DB_MIN_IDLE:5}
+  rabbitmq:
+    listener:
+      simple:
+        prefetch: ${APP_WORKER_PREFETCH:50}
+
+logging:
+  level:
+    root: INFO
+
+management:
+  endpoint:
+    health:
+      group:
+        readiness:
+          include: db,rabbit,readinessState

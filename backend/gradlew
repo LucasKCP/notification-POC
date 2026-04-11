@@ -1,0 +1,21 @@
+#!/bin/sh
+
+set -eu
+
+APP_HOME=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+WRAPPER_JAR="$APP_HOME/gradle/wrapper/gradle-wrapper.jar"
+export GRADLE_USER_HOME="${GRADLE_USER_HOME:-$APP_HOME/../.gradle-local}"
+export JAVA_HOME="${JAVA_HOME:-/Users/lucaskum/Library/Java/JavaVirtualMachines/semeru-21.0.9/Contents/Home}"
+mkdir -p "$GRADLE_USER_HOME"
+
+if [ -f "$WRAPPER_JAR" ]; then
+  exec java -classpath "$WRAPPER_JAR" org.gradle.wrapper.GradleWrapperMain "$@"
+fi
+
+if command -v gradle >/dev/null 2>&1; then
+  exec gradle "$@"
+fi
+
+echo "Gradle is not installed and gradle-wrapper.jar is missing."
+echo "Open the backend as a Gradle project in your IDE or install Gradle and run: gradle wrapper"
+exit 1

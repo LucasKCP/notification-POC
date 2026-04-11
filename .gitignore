@@ -22,3 +22,23 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Backend
+backend/target/
+backend/build/
+.gradle/
+.mvn/
+.m2/
+.gradle-local/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE and local config
+.DS_Store
+.env
+.env.*
+!.env.example
+/.idea/

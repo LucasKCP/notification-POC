@@ -1,0 +1,10 @@
+.git
+.github
+.idea
+.DS_Store
+docs
+backend/.gradle
+backend/.gradle-local
+backend/build
+frontend/node_modules
+frontend/dist
